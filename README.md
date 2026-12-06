@@ -20,16 +20,13 @@
  
 ## 👨‍💻 About Me
  
-```js
-const moriarty = {
-  role: "Full-Stack Developer",
-  education: "Software Engineering (RPL) @ Universitas Pendidikan Indonesia",
-  languages: ["PHP", "JavaScript", "Kotlin", "VB.NET"],
-  currentlyLearning: ["Clean Code", "Software Architecture", "Project Structure"],
-  lookingFor: "Collaboration on web & mobile projects",
-  contact: "galangjihad88@gmail.com",
-};
-```
+I'm a Software Engineering (RPL) student at **Universitas Pendidikan Indonesia (UPI)** with a passion for building complete web and mobile solutions, from clean, responsive interfaces to reliable backend logic.
+ 
+- 🎓 Studying Software Engineering at Universitas Pendidikan Indonesia
+- 💻 Full-stack developer working with **PHP, JavaScript, Kotlin, and VB.NET**
+- 🌱 Currently learning clean code, software architecture, and better project structure
+- 🤝 Open to collaborating on web and mobile projects
+- 📫 Reach me at **galangjihad88@gmail.com**
  
 ---
  
